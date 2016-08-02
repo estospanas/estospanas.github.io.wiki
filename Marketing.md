@@ -9,9 +9,10 @@ instagram: @estospanasweb
 correo: info@camconsulting.online
 
 # Logo Twitter  
+![Logo Twitter](https://s3.eu-central-1.amazonaws.com/camconsulting/estos-panas-logo-cuadrado.jpg)  
 
 
-![Logo Twitter](https://s3.eu-central-1.amazonaws.com/camconsulting/estos-panas-logo-cuadrado.png) 
+# Portada Twitter   
 
-# Portada Twitter  
 ![Portada Twitter](https://s3.eu-central-1.amazonaws.com/camconsulting/Estos+Pana+Portada+Twitter.png)
+
