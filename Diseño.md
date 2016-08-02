@@ -30,3 +30,14 @@ Paleta:
 * Nav: Montserrat
 * Títulos: Alegreya
 * p: Open Sans
+
+***
+
+# User stories:
+* Encontrar información sobre cultura, estilo de vida, actividades, eventos en el país de destino (España) (blog)
+* Entender el proceso de integración: dificultad, coste, apoyo local, eventos, actividades (blog)
+* Encontrar una mano amiga que lo ayude a integrarse (quienes somos)
+* Encontrar a personas que estén en su misma situación (redes sociales)
+* Realizar consultas (servicios)
+
+ 
