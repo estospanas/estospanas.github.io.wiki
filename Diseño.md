@@ -27,9 +27,9 @@ Paleta:
 
 #Tipografías
 * Logo: Sansita One
-* Nav: Montserrat
+* Nav: Roboto
 * Títulos: Alegreya
-* p: Open Sans
+* p: Roboto
 
 ***
 
@@ -39,12 +39,12 @@ Paleta:
 * Encontrar una mano amiga que lo ayude a integrarse (quienes somos)
 * Encontrar a personas que estén en su misma situación (redes sociales)
 * Realizar consultas (servicios)
+* Feed de Twitter
 
 # User stories v1.1:
 * Botón llamada directa a Skype
 * Pago en línea de la consulta
 * Suscribirse a boletín
-* Feed de Twitter
 * Feed de IG
 
  
