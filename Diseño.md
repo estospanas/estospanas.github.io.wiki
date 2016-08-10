@@ -12,9 +12,8 @@ Paleta:
 * verde: #209687  
 
 **Logo Monocromo**  
-
-
-![logo bw](https://s3.eu-central-1.amazonaws.com/estospanas/logo-mono.png)  
+[  ![logo bw](https://s3.eu-central-1.amazonaws.com/estospanas/logo-mono.png) ](https://s3.eu-central-1.amazonaws.com/estospanas/logo-mono.png)
+ 
 
 
 
