@@ -8,28 +8,28 @@
 
 Paleta:
 * blanco: #FFFFFF
-* naranja: #FE930F
-* azul: #0078B2  
+* rojo: #EA6C6F
+* verde: #209687  
 
 **Logo Monocromo**  
 
 
-![logo bw](https://s3.eu-central-1.amazonaws.com/estospanas/estos-panas-logo-bw.png)  
+![logo bw](https://s3.eu-central-1.amazonaws.com/estospanas/logo-mono.png)  
 
 
 
 Paleta:
 * blanco: #FFFFFF
-* gris oscuro: #4A4A4A
-* gris claro: #9B9B9B
+* gris oscuro: #9B9B9B
+* gris claro: #CDC7C7
 
 ***
 
 #Tipografías
 * Logo: Sansita One
-* Nav: Roboto
+* Nav: Montserrat
 * Títulos: Alegreya
-* p: Roboto
+* p: Open Sans
 
 ***
 
@@ -39,12 +39,12 @@ Paleta:
 * Encontrar una mano amiga que lo ayude a integrarse (quienes somos)
 * Encontrar a personas que estén en su misma situación (redes sociales)
 * Realizar consultas (servicios)
-* Feed de Twitter
 
 # User stories v1.1:
 * Botón llamada directa a Skype
 * Pago en línea de la consulta
 * Suscribirse a boletín
+* Feed de Twitter
 * Feed de IG
 
  
