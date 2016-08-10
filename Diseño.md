@@ -3,7 +3,7 @@
 **Logo Color**  
 
 
-![logo color](https://s3.eu-central-1.amazonaws.com/estospanas/estos-panas-logo.png) 
+![logo color](https://s3.eu-central-1.amazonaws.com/estospanas/logo.png) 
  
 
 Paleta:
