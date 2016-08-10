@@ -13,6 +13,4 @@ correo: info@camconsulting.online
 
 
 # Portada Twitter   
-
-![Portada Twitter](https://s3.eu-central-1.amazonaws.com/camconsulting/Estos+Pana+Portada+Twitter.png)
-
+[ ![](https://s3.eu-central-1.amazonaws.com/estospanas/Twitter+cover.png)](https://s3.eu-central-1.amazonaws.com/estospanas/Twitter+cover.png)
